@@ -1,0 +1,55 @@
+{
+  "project_info": {
+    "project_number": "730711167047",
+    "firebase_url": "https://radhe-shyam-b50fb-default-rtdb.firebaseio.com",
+    "project_id": "radhe-shyam-b50fb",
+    "storage_bucket": "radhe-shyam-b50fb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:730711167047:android:b49784c04cb94610d1e162",
+        "android_client_info": {
+          "package_name": "com.example.radhe_shyam"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "730711167047-ha8mp36v6li7mia2qtf12e5khckvq28i.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.radhe_shyam",
+            "certificate_hash": "a005b56a729d076dc25ed3b9e3357ca656694f00"
+          }
+        },
+        {
+          "client_id": "730711167047-fgplmvrb8n3rikm070cqf16g2p0nkbfg.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAOKL08EIlwop1hFqVmmMBit583JwtZZzA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "730711167047-fgplmvrb8n3rikm070cqf16g2p0nkbfg.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "730711167047-gjqpg7rchfd3s9vb3uk0sde4b4r013lj.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.radheShyam"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
